@@ -1,0 +1,40 @@
+SPERTOGROUP image upload index
+=============================
+
+1) LOGO
+- path: LOGOS/logo-sperto.png
+- תפקיד: לוגו האתר / open graph / twitter card
+
+2) צוות מנהלים
+- path: SPERTO PORTADA/gilad.jpg
+- תפקיד: תמונת פרופיל של Capt. Gilad Semel
+
+3) צוות מנהלים - Tsahi
+- path: fotos/tsahi-kapner.jpg
+- תפקיד: תמונת פרופיל של Lic. Tsahi Kapner
+
+4) צוות מנהלים - Javier
+- path: fotos/javier-cerda.jpg
+- תפקיד: תמונת פרופיל של Lic. Javier Cerda
+
+5) סליידרים / קופונים טקסט 
+- קבצים חיצוניים ב-URL (picsum.photos) - אין צורך לשים מקומי אלא אם רוצים להחליף בגרסאות מקומיות:
+  * https://picsum.photos/seed/spteam/800/400
+  * https://picsum.photos/seed/sptrain/400/200
+  * https://picsum.photos/seed/spescolta/400/200
+  * https://picsum.photos/seed/sptacteam/400/180
+  * https://picsum.photos/seed/spintelis/400/180
+  * https://picsum.photos/seed/spelitech/400/180
+  * https://picsum.photos/seed/spkabat/400/160
+  * https://picsum.photos/seed/spgestion/400/160
+  * https://picsum.photos/seed/spcursos/400/160
+  * https://picsum.photos/seed/spviajes/400/160
+  * https://picsum.photos/seed/spgal1/400/200
+  * https://picsum.photos/seed/spgal2/400/200
+  * https://picsum.photos/seed/spgal3/400/200
+  * https://picsum.photos/seed/spgal4/400/200
+  * https://picsum.photos/seed/spgal5/400/200
+
+הערה:
+- אם רוצים להסיר תלות ב-picsum, החליפו כל src של URL לפנימי, למשל: fotos/spteam.jpg
+- שמות קבצים הם הצעה; בחר שם קריא לפי התוכן.
